@@ -25,6 +25,7 @@ use report::{Regulation, Requirement};
 use report_exposure::{Exposure, Reach};
 
 /// FISA's Titles I, III and IV.
+#[derive(Clone, Copy, Debug)]
 pub struct Fisa;
 
 const REQUIREMENTS: &[&dyn Requirement] = &[

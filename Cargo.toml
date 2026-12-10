@@ -19,5 +19,9 @@ report = { workspace = true }
 # asks them (`report_exposure`), each cited here.
 report-exposure = { workspace = true }
 
+[dev-dependencies]
+# The installation every test composes (`report::fixture`).
+report = { workspace = true, features = ["test-support"] }
+
 [lints]
 workspace = true

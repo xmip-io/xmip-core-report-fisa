@@ -10,7 +10,8 @@ fn it_names_each_requirement_once_cites_it_and_judges_nothing() {
 
 #[test]
 fn it_probes_the_four_exposures_and_the_wire_each_cited_in_the_code() {
-    let probed = Composed::of(LOCATIONS).probed_with(Box::new(Fisa));
+    let composed = Composed::of(LOCATIONS);
+    let probed = composed.probed_with(&Fisa);
     assert!(probed.title().contains("chapter 36"), "{}", probed.title());
     assert!(
         probed
